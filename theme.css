@@ -1,0 +1,18 @@
+
+:root{--glass:linear-gradient(160deg,rgba(13,27,48,.78),rgba(6,13,25,.78))}
+body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;background:radial-gradient(60vw 40vh at 85% -5%,rgba(45,123,255,.18),transparent 70%),radial-gradient(50vw 40vh at 0 100%,rgba(0,255,179,.08),transparent 70%)}
+.reveal{transition:opacity .9s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezier(.2,.8,.2,1)}
+.card,.proj,.row{--mx:50%;--my:0%;background:var(--glass);border:1px solid rgba(25,240,255,.14);border-radius:20px;backdrop-filter:blur(10px);transition:transform .4s cubic-bezier(.2,.8,.2,1),border-color .3s,box-shadow .4s}
+.card:hover,.proj:hover,.row:hover{background:radial-gradient(380px circle at var(--mx) var(--my),rgba(25,240,255,.12),transparent 65%),var(--glass);border-color:rgba(25,240,255,.4);transform:translateY(-3px)}
+.proj{padding:30px 28px;margin-bottom:18px;border-bottom:1px solid rgba(25,240,255,.14)}
+.row{padding:20px 26px;margin-bottom:12px}
+.proj.feat{border-color:rgba(25,240,255,.5);box-shadow:0 24px 70px -34px rgba(25,240,255,.55)}
+.proj.feat h3::after{content:"FEATURED";font:600 11px var(--mono);letter-spacing:.14em;color:#00121a;background:linear-gradient(135deg,var(--cy),var(--tl));padding:4px 10px;border-radius:99px;margin-left:12px;vertical-align:middle}
+.res figure{margin:0}.res img{border-radius:16px;border:1px solid var(--line);width:100%;height:auto;cursor:zoom-in;transition:transform .4s}.res a:hover img{transform:scale(1.015)}
+.res figcaption{font:12px var(--mono);color:var(--mut);margin-top:10px;letter-spacing:.06em}
+.adslot{max-width:1180px;margin:24px auto 0;padding:0 24px;text-align:center;position:relative;z-index:1}
+.adslot small{display:block;font:11px var(--mono);color:var(--mut);letter-spacing:.12em;margin-bottom:8px}.adslot iframe{max-width:100%;border:0;border-radius:8px}
+.zm{position:fixed;inset:0;z-index:130;background:rgba(2,5,11,.94);display:grid;place-items:center;padding:20px;cursor:zoom-out;animation:zf .25s}
+.zm img{max-width:96vw;max-height:92vh;border-radius:10px}@keyframes zf{from{opacity:0}}
+@media(max-width:640px){.proj{grid-template-columns:1fr;padding:24px 20px}.proj-n{font-size:44px}.row{padding:18px}}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;transition-duration:.01ms!important}}
